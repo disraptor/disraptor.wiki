@@ -84,7 +84,7 @@
    7.5. Start the local development server.
 
    ```sh
-   bundle exec rails server
+   RAILS_ENV=development bundle exec rails server
    ```
 
 8. Create a new admin user. With this user, you can log in to Discourse once the server was started.
@@ -93,41 +93,41 @@
    RAILS_ENV=development bundle exec rake admin:create
    ```
 
-8. Start the local development server like this:
+9. Start the local development server like this:
 
    ```sh
-   bundle exec rails server
+   RAILS_ENV=development bundle exec rails server
    ```
 
    or like this to have the server be available remotely:
 
    ```sh
-   bundle exec rails server --binding=0.0.0.0
+   RAILS_ENV=development bundle exec rails server --binding=0.0.0.0
    ```
 
-9. Setup Disraptor.
+10. Setup Disraptor.
 
-   9.1. Clone the Disraptor repository ([github.com/disraptor/disraptor](https://github.com/disraptor/disraptor/)).
+   10.1. Clone the Disraptor repository ([github.com/disraptor/disraptor](https://github.com/disraptor/disraptor/)).
 
-   9.2. Navigate to Discourse’s plugin directory.
+   10.2. Navigate to Discourse’s plugin directory.
 
    ```sh
    cd discourse/plugins
    ```
 
-   9.3. Create a symbolic link to the location of the Disraptor plugin (the following command assumes that the Disraptor repository is located right next to the Discourse repository).
+   10.3. Create a symbolic link to the location of the Disraptor plugin (the following command assumes that the Disraptor repository is located right next to the Discourse repository).
 
    ```sh
    ln -s ../../disraptor disraptor
    ```
 
-10. Login to Discourse at [localhost:3000](http://localhost:3000).
-11. Activate the Disraptor plugin.
+11. Login to Discourse at [localhost:3000](http://localhost:3000).
+12. Activate the Disraptor plugin.
 
-    11.1. Navigate to [localhost:3000/admin/plugins](http://localhost:3000/admin/plugins)
+    12.1. Navigate to [localhost:3000/admin/plugins](http://localhost:3000/admin/plugins)
 
-    11.2. Click *Settings* next to “disraptor”.
+    12.2. Click *Settings* next to “disraptor”.
 
-    11.3. Check *Enable Disraptor* and apply the changes by pressing the tick mark next to the checkbox.
+    12.3. Check *Enable Disraptor* and apply the changes by pressing the tick mark next to the checkbox.
 
-12. Create a new route at [localhost:3000/admin/plugins/disraptor](http://localhost:3000/admin/plugins/disraptor)
+13. Create a new route at [localhost:3000/admin/plugins/disraptor](http://localhost:3000/admin/plugins/disraptor)
