@@ -1,3 +1,7 @@
+(**Note**: This document deals with the concept of routes in terms of Ember and Rails applications, not with Disraptor routes.)
+
+---
+
 The Disraptor plugin allows you to configure routes via Discourse’s plugin pages ([localhost:3000/admin/plugins/disraptor](http://localhost:3000/admin/plugins/disraptor)). Routes created there will be transferred to the server and stored in Discourse’s PluginStore. A couple of components are required for this data exchange to work.
 
 Also, one must pay close attention to the naming conventions that are used in the world of Ruby/Rails/Discourse. For this example, I deliberately use a two-word HTTP endpoint (`/favorite_pets`) to illustrate common pitfalls; issues that might not be obvious with an endpoint like `/pets`.
